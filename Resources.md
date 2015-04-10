@@ -10,6 +10,9 @@ Incoming description
 * [Virtual Reality in Space - Control VR & Oculus](https://www.youtube.com/watch?v=KkPjLBxYqoQ)
 * [Virtual Reality Based on Neuroscience](https://www.youtube.com/watch?v=E9rc_-PjMtU)
 
+### Apps & Games
+* [WearVR - Virtual Reality app store](https://wearvr.com/)
+
 ### Development Resources
 * [Unreal Engine - Virtual Reality Development](https://docs.unrealengine.com/latest/INT/Platforms/VR/index.html)
 * [Fabric Engine](http://fabricengine.com/virtual-reality/)
